@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compound Interest Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form action="submit" class="form">
+        <div class="glass-calculator">
+        <h2>Growth Forecaster</h2>
+        
+        <div class="input-group">
+            <label for="principal">Principal Amount (₹)</label>
+            <input type="number" id="principal"  step="100">
+        </div>
+
+        <div class="input-group">
+            <label for="rate">Annual Interest Rate (%)</label>
+            <input type="number" id="rate"  step="0.1">
+        </div>
+
+        <div class="input-group">
+            <label for="time">Time Period (Years)</label>
+            <input type="number" id="time" step="1">
+        </div>
+
+        <div class="input-group">
+            <label for="frequency">Compounding Frequency</label>
+            <select id="frequency">
+                <option value="1">Annually (1/yr)</option>
+                <option value="2">Semi-Annually (2/yr)</option>
+                <option value="4">Quarterly (4/yr)</option>
+                <option value="12" selected>Monthly (12/yr)</option>
+            </select>
+        </div>
+
+        <button id="calculate-btn">Calculate Interest</button>
+
+        <div class="result-box">
+            <div class="result-row">
+                <span>Total Amount:</span>
+                <span id="total-value" class="highlight">₹0.00</span>
+            </div>
+            <div class="result-row">
+                <span>Interest Earned:</span>
+                <span id="interest-value">₹0.00</span>
+            </div>
+        </div>
+    </div>
+    </form>
+    <script src="script.js"></script>
+</body>
+</html>
